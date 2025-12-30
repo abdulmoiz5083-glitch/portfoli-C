@@ -1,0 +1,70 @@
+
+
+/* body */
+#main{
+    position: absolute;
+    top: 60px;
+    left: 40px;
+    height: 950px;
+    width: 95%;
+    
+
+}
+#myp{
+     height:60px;
+    width: 90%;
+    padding: 30px;
+    font-size: 30px;
+    
+    
+    
+} 
+.p1{
+      background-color:rgb(61, 60, 60);
+    padding-top: 10px;
+    padding-left: 15px;
+    height:180px;
+    width:90%;
+    margin: 15px;
+    border: 0.4px solid white;
+    border-radius: 10px;
+    word-spacing: 5px;
+         box-shadow: 0 0 10px rgb(104, 103, 103), 0 0 15px rgb(104, 103, 103), 0 0 20px rgb(104, 103, 103);
+
+}
+.p1:hover{
+    height: 200px;
+    width:92%;
+    
+}
+h2{
+    background-color:rgb(61, 60, 60);
+    font-size: 35px;
+    color: yellowgreen;
+    display: inline-block;
+
+}
+p{
+    background-color:rgb(61, 60, 60);
+    font-size: 30px;
+}
+input{
+    position: relative;
+    left: 700px;
+    text-align: center;
+    background-color: seagreen;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.comp{
+    margin-left: 500px;
+    padding:8px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    background-color: seagreen;
+}
